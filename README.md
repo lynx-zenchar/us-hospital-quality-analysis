@@ -15,3 +15,8 @@
 <img width="1330" height="743" alt="image" src="https://github.com/user-attachments/assets/700cabcb-0bef-4a81-8c63-b0c2bee211d0" />
 
 <img width="1331" height="740" alt="image" src="https://github.com/user-attachments/assets/b0304019-2621-45cf-a00d-9932679562ce" />
+
+##
+
+Issues:
+- CSV_2_HCAHPS-Hospital.csv and CSV_3_Timely_and_Effective_Care-Hospital.csv were not uploaded due to file size constraints on GitHub. Follow Report on where to download them on CMS website. 
